@@ -57,4 +57,4 @@ We may amend the terms of this Policy without notice to Users. Unless otherwise 
 ## Contact for Inquiries
 Please direct any inquiries on this Policy to the following:
 
-E-mail address： genmaonline@gmail.com
+E-mail address： simpleonetokyo@gmail.com
